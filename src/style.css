@@ -1,0 +1,22 @@
+@import "tailwindcss";
+@plugin "daisyui" {
+  themes: light --default, dark --prefersdark;
+}
+
+.post-it {
+  font-family: "Mr Dafoe", cursive;
+  font-weight: 400;
+  font-style: normal;
+  
+  @apply absolute 
+    flex items-center justify-center
+    w-56 h-56 
+    bg-amber-200 
+    top-10 left-10 
+    shadow-md/50 
+    text-black text-3xl text-center
+    p-4
+    cursor-default
+    hover:rotate-none! hover:scale-125 hover:z-10
+    ;
+}
